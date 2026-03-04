@@ -1,0 +1,94 @@
+Backbone - Espinha Dorsal da internet
+Provedores de Acesso - Empresas telefonicas (ex Tim/Vivo/Claro)
+Tipos de acessos: 
+- Dial-Up (Internet Discada)
+- ADSL (Banda Larga)
+- Fibra ótica (Autal)
+- Rádio
+- Satélite (Star Link)
+- Móvel
+P2P (peer to peer)
+
+TCP/IP - Protocolos de comunicação entre computadores, trabalha com modelos de camadas
+Camadas: 
+1. Física (ex: placa de rede Cabo Azul/Wifi)
+2. Rede (ex: ip)
+3. Transporte (ex: TCP, UDP)
+4. Aplicação (ex: FTP, SMTP, HTTP)
+
+TCP x UPD
+UPD: Rápido / Não confiável / Serve melhor para Livestream
+TCP: Um pouco mais lento / Handshake (confirmação de recebimento) / Integridade e Ordem de dados
+
+Portas (Ports)
+Portas por onde os dados sairão e chegarão:
+- 20: FTP (envio de arquivos)
+- 22: SSH (conexão segura p/ envio de arquivos)
+- 25: SMTP (emails)
+- 53: DNS (ip-nome / nome-ip)
+- 80: HTTP (internet)
+- 443: HTTPS (internet segura)
+
+Modem - converte dados em um formato que possa ser transmitido de um computador para outro e lido.
+
+Roteador 
+- distribui internet para um ou mais dispositivos de uma rede
+- pode fazer comunicação entre redes
+- "carro do ovo"
+
+Switch
+- distribui internet para um ou mais dispositivos de uma rede
+- Criado para ser inteligente (distribui as requisições corretamente)
+
+Exercício - Aula 3 -
+Porta do Gmail: 993 IMAP (seguro) & 143 IMAP (sem criptografia)
+Porta do Apache: 80 (HTTP) & 443 (HTTPS)
+
+Conexão Móvel
+- 1G (analógico) 10kbps
+- 2G (digital) 97kbps
+- GPRS/2.5G 32-80kbps dados + voz
+- EDGE/2.75G 128-236kbps
+- 3G 7Mbps
+- 4G 22,1 Mbps
+- 5G 10Gbps
+
+Wi-Fi
+- IEEE 802.11: 2.4GHz
+- IEEE 802.11a: 5GHz
+- IEEE 802.11b: 2.4GHz - 11Mbps (diminuição de interferência)
+- IEEE 802.11g: 2.4HGz - 54Mbps
+- IEEE 802.11n: 5GHz - 600Mbps
+
+Segurança:
+WEP: chaves de 64 bits e 128 bits
+WPA: chave trocada periodicamente (mesmo tamanho)
+WPA2 (AES) (802.11i): +segurança & +processamento
+
+Bluetooth
+Conexão de ponto-a-ponto (sem necessidade de internet)
+
+Web-server
+- Estático: servidor físico onde estão armazenados arquivos, softwares, banco de dados.
+- Dinâmico: softwares qyue estão presentes no servidor físicos. (Arquivos - File Server / Aplicações - aplication Server / Bando de dados - Database)
+
+Stacks
+Pilhas de tecnologia, conjuntos de softwares necessários e sufucientes para executar um aplicativo/programa. Linguagens de programação. Ambientes e ferramentas de interação com app/sw. Capacidade e limitação de performance. 
+
+Exercício - Aula 6 -
+Empresa: Google
+Backend: C++, Go, Java
+Frontend: Angular
+Infra: Kubernets
+
+Empresa: Meta
+Backend: Hack, PHP, C++
+Frontend: React
+Infra: MHVM + DC próprio
+
+Empresa: IBM
+Backend: Java, C++, COBOL
+Frontend: Enterprise Apps
+Infra: OpenShift
+
+

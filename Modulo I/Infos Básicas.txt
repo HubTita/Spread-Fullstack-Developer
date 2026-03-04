@@ -1,0 +1,32 @@
+BLOB -> tipo | tamanho | \0 | conteúdo
+TREE -> \0 | blob| sha1 blob | nome do arquivo
+COMMIT -> tree | sha1 tree | parent | autor | mensagem | timestamp
+
+Chave SSH - forma segura de estabelecer conexão entre 2 máquinas.
+
+Criar a chave via CLI -> Adiciona no GitHub (Chave Publica) -> Inicia o processo do Agent SSH -> Passa a Chave Privada
+
+Tracked (arquivos que o Git sabe que existe):
+- Unmodified = arquivo sem modificação;
+- Modified = arquivo modificado;
+- Staged = área onde o arquivo está "aguardando" para fazer parte da commit
+Untracked (arquivos novos que o git "não sabe que existe")
+
+---- COMANDOS -----
+mkdir - Criar Diretório
+ls - listar
+ls -a - listar ocultos
+Ctrl + L - limpar CMD
+cd - ir para a pasta
+cd .. - voltar a pasta anterior
+git init - iniciar git 
+git config -- global user.email - atrelar um email ao commit
+git config -- global user.name - atrelar um apelido/nome ao commit
+git add * - adicionar (todos) od arquivos a commit
+git commit -m "nome da commit" -  para criar a commit
+git status - saber o status atual dos arquivos (Unmodified/Modified/Staged)
+mv nome do arquivo ./pasta - mover arquivo
+git remote add origin link do GitHub - para vincular o repositório (pasta raiz) do pc ao github 
+git pull origin master - puxa os arquivos do GitHub pra máquina local
+git clone url do repositório - baixar um repositorio do GitHub
+git remote -v - mostra o repositório do GitHub onde está apontado
